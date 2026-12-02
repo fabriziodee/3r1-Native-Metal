@@ -100,3 +100,17 @@ descriptor and allocation tracking, bridge/service selection, and live launch
 validation. It would be a new candidate, not a reconstruction certified to match
 V41.2. The R1 exit conditions still apply; relabeling historical code or passing
 more synthetic fixtures would not complete them.
+
+## Prepared local publication bundle — December 2, 2026
+
+The maintainer prepared a **local, not-yet-pushed** 60 KB R1 source bundle with the following five files. A basic text/binary/private-path check passed, but the complete patch content has not been independently reviewed or committed; the SHA-256 values below are supplied by the maintainer's terminal output.
+
+| Intended path in handoff | SHA-256 |
+| --- | --- |
+| `native/N41BufferViews.h` | `5decadf29009f7108f9a790d1d648492e5dd81ed6e38f814afa4d32b3ac5d7cf` |
+| `native/N41BufferViews.m` | `33f584a01df8ac386a87491a1fd1fc15368b81599845c207bec29c2499ba7195` |
+| `patches/v412-runtime.patch` | `582686903a830ff5884c20654f3a10771e2ee0c20c68fe732ba139339e54069c` |
+| `patches/v4134-cumulative.patch` | `5a415b82e204d5bbe6c8e2ce1d970bfa91880070fae57e8d1739659d13fc7f45` |
+| `patches/v4141-cumulative.patch` | `1f4e7f61d5310efead7933f6ec305705e390bde30394e85875a065bd30998460` |
+
+The local Rust toolchain is 1.100.0. This document does not imply the above sources were uploaded, that V41.4.1 compiled, or that R1 admission passed. The main branch and working game runtime remain separate.
